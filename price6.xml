@@ -1,0 +1,2004 @@
+<yml_catalog date="2026-07-16 09:41">
+<script id="eppiocemhmnlbhjplcgkofciiegomcon"/>
+<script/>
+<script/>
+<shop>
+<name>Сушиселл</name>
+<company>Сушиселл</company>
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki</url>
+<platform>Goulash.tech</platform>
+<categories>
+<category id="278">Новинки</category>
+<category id="27884">Средне острый</category>
+<category id="2782">С лососем</category>
+<category id="2788">С курицей</category>
+<category id="2781">С тунцом</category>
+<category id="27814">С креветкой</category>
+<category id="289">Акции</category>
+<category id="28985">Острый</category>
+<category id="28983">Слабо острый</category>
+<category id="28984">Средне острый</category>
+<category id="2892">С лососем</category>
+<category id="2898">С курицей</category>
+<category id="28914">С креветкой</category>
+<category id="297">Дети любят</category>
+<category id="305">Том Ям</category>
+<category id="280">Наборы</category>
+<category id="28085">Острый</category>
+<category id="28084">Средне острый</category>
+<category id="2802">С лососем</category>
+<category id="2808">С курицей</category>
+<category id="28015">С угрем</category>
+<category id="2801">С тунцом</category>
+<category id="28014">С креветкой</category>
+<category id="281">Роллы</category>
+<category id="28184">Средне острый</category>
+<category id="28172">Вегетарианское блюдо</category>
+<category id="2816">Лук</category>
+<category id="2812">С лососем</category>
+<category id="2818">С курицей</category>
+<category id="28115">С угрем</category>
+<category id="2811">С тунцом</category>
+<category id="28114">С креветкой</category>
+<category id="282">Запеченные</category>
+<category id="28283">Слабо острый</category>
+<category id="28285">Острый</category>
+<category id="2822">С лососем</category>
+<category id="2828">С курицей</category>
+<category id="28215">С угрем</category>
+<category id="28214">С креветкой</category>
+<category id="283">Суши и онигири</category>
+<category id="28384">Средне острый</category>
+<category id="2832">С лососем</category>
+<category id="2838">С курицей</category>
+<category id="28315">С угрем</category>
+<category id="2831">С тунцом</category>
+<category id="28314">С креветкой</category>
+<category id="284">Закуски</category>
+<category id="28414">С креветкой</category>
+<category id="294">Напитки</category>
+<category id="286">Десерты</category>
+<category id="288">Соусы и специи</category>
+</categories>
+<offers>
+<offer id="8787" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/deserty/product/8787-minari-yagodnyi-topping</url>
+<price>409</price>
+<currencyId>RUR</currencyId>
+<categoryId>286</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a206505b12d7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Минари + Ягодный топпинг</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>210 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>десерты</custom_label_0>
+</offer>
+<offer id="8798" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/8798-orehovyi-sous-40gr</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dbb1677f1_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ореховый соус 40гр</name>
+<description>Соус ореховый </description>
+<weight>40 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="8799" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/8799-slivochnyi-mango</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dc318fda2_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сливочный манго</name>
+<description/>
+<weight>40 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="8800" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/8800-soevyi-sous-</url>
+<price>35</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dc7d1ec77_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Соевый соус </name>
+<description/>
+<weight>30 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="8803" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/8803-spaisi-sous</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dd1f32e56_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Спайси-соус</name>
+<description/>
+<weight>40 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="8806" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/8806-chesnochnyi-sous-</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dd988c5ad_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Чесночный соус </name>
+<description/>
+<weight>40 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="8809" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zakuski/product/8809-kartofelnye-dolki</url>
+<price>199</price>
+<currencyId>RUR</currencyId>
+<categoryId>284</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a206570e8919_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Картофельные дольки</name>
+<description/>
+<weight>150 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>закуски</custom_label_0>
+</offer>
+<offer id="8810" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zakuski/product/8810-krevetki-tempura-sous-na</url>
+<price>615</price>
+<currencyId>RUR</currencyId>
+<categoryId>284</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a460e8aca62_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Креветки темпура + соус на выбор</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>115 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>закуски</custom_label_0>
+</offer>
+<offer id="8820" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8820-zapechennyi-s-krabom</url>
+<price>405</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69aeb37d453eb_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Запеченный с крабом</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>260 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8821" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8821-cezar-s-kuricei</url>
+<price>439</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e5ead0b9e_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Цезарь с курицей</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>270 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8823" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8823-sendvich-s-lososem-sous</url>
+<price>719</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e5a2539ba_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сэндвич с лососем + соус на выбор</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>370/40гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8826" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8826-ebi-hot</url>
+<price>455</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6992060b00080.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Эби хот</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>230 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8828" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8828-lava-tempura</url>
+<price>565</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a0020d7714bc_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава Темпура</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>280 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8829" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8829-gavaii</url>
+<price>445</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e20a9787e_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Гавайи</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>280 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8830" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8830-jarenyi-miks-xl</url>
+<price>719</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6826efe076103.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Жареный микс XL</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>320 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8831" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8831-zapechennyi-s-kalmarom</url>
+<price>479</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69920530e1a0c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Запеченный с кальмаром</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>300гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8834" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8834-kani-uest</url>
+<price>535</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e39920561_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Кани уэст</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>290 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8836" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8836-rokki</url>
+<price>429</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e438773e4_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Рокки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>280 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8837" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8837-lava-tempura-s-krevetkoi</url>
+<price>509</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e3db596cf_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава темпура с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>275 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8840" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8840-syake-hot</url>
+<price>535</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a001ee9e60af_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сяке хот</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>230 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8841" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8841-cezar-s-krevetkoi</url>
+<price>445</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcce0137d7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Цезарь с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8844" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8844-chiken-krab</url>
+<price>465</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e6268bb99_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Чикен-краб</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>310 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8845" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8845-rokfor</url>
+<price>379</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e45540408_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Рокфор</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>260 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8850" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8850-tori-tortilyas</url>
+<price>399</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2064ec2f633_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Тори тортильяс</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>190 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8851" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8851-tortilya-s-krevetkoi</url>
+<price>465</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/698eb5128beb9.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Тортилья с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>200 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8855" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/8855-sendvich-s-krevetkoi</url>
+<price>449</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/699205dc39eab_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сэндвич с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>235 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="8860" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sushi/product/8860-onigiri-s-kuricei</url>
+<price>205</price>
+<currencyId>RUR</currencyId>
+<categoryId>283</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68d97dbdb5532_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Онигири с курицей терияки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>100 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>суши и онигири</custom_label_0>
+</offer>
+<offer id="8861" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8861-filadelfiya-maki</url>
+<price>639</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44dfd3fa2c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Филадельфия маки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>245 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8866" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8866-mini-filadelfiya</url>
+<price>549</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44dd8d6921_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Мини-Филадельфия</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>240 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8868" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8868-roll-losos</url>
+<price>389</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a73d74a0782_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Лосось</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>140 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8869" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8869-lava-s-lososem</url>
+<price>509</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6992058903aec_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава с лососем</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8870" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8870-mister-krabs</url>
+<price>409</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69157e96c2ea7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Мистер Крабс</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>210гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8871" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8871-akira-s-krevetkoi</url>
+<price>415</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a206442430de_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Акира с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>205 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8875" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/stocks/product/8875-roll-akira-maki</url>
+<price>289</price>
+<oldprice>495</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>289</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcdd89b4a5_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Акира маки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>205 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>акции</custom_label_0>
+</offer>
+<offer id="8878" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8878-filadelfiya-s-krevetkoi</url>
+<price>669</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44ec6a4004_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Филадельфия с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>265 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8880" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8880-kabuki</url>
+<price>429</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a4474be4c48_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Кабуки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>220 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8881" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8881-kaliforniya-s-krab-kremom</url>
+<price>499</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcd504f304_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Калифорния с краб-кремом</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>225 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8882" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8882-kaliforniya-s-krevetkoi</url>
+<price>549</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a447db78b3d_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Калифорния с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>215 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8886" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8886-kranch</url>
+<price>429</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a4492c45edd_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Кранч</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>240 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8889" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8889-lava-s-krevetkoi</url>
+<price>489</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcd2793180_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8891" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8891-filadelfiya-s-ogurcom</url>
+<price>639</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44e87573f0_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Филадельфия с огурцом</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>265 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8892" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8892-unagi-filadelfiya-maki</url>
+<price>699</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44e718d62b_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Унаги-Филадельфия маки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>270 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8893" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8893-syake-tortilyas</url>
+<price>669</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a451c5706d1_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сяке Тортильяс</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>180 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8896" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8896-roll-ogurec</url>
+<price>175</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2064b2d1682_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Огурец</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>150 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8899" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8899-roll-krevetka-syr</url>
+<price>305</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2064cf2d23d_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Креветка-сыр</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>160 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8902" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8902-skrabbi-du</url>
+<price>455</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a4532b8a054_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Скрабби Ду</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>265 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8904" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8904-kani-kappa</url>
+<price>435</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69d906d39e43b_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Кани Каппа</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>245 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8909" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8909-roll-avokado</url>
+<price>235</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6b75b9ba4e_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Авокадо</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>140 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8916" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8916-syake-spaisi</url>
+<price>535</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69aeb72b39db9_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сяке Спайси</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>170 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8919" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8919-syake-krispi</url>
+<price>535</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a002125669fc_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сяке криспи</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>215 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8929" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sushi/product/8929-sushi-losos</url>
+<price>195</price>
+<currencyId>RUR</currencyId>
+<categoryId>283</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68304e4087b04.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Суши Лосось</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>35 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>суши и онигири</custom_label_0>
+</offer>
+<offer id="8930" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sushi/product/8930-sushi-ugor</url>
+<price>205</price>
+<currencyId>RUR</currencyId>
+<categoryId>283</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68304f0b1a9d6.webp</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Суши Угорь</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>45 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>суши и онигири</custom_label_0>
+</offer>
+<offer id="8933" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/8933-nabor-soevyi-sous-i</url>
+<price>35</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dbb30c3e8_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Набор соевый соус и палочки</name>
+<description/>
+<weight>35 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="8935" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8935-unagi-filadelfiya-lait</url>
+<price>575</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44e52bda4f_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Унаги-Филадельфия лайт</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8940" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8940-filadelfiya-miks</url>
+<price>669</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44e400977c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Филадельфия микс</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>265 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8942" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8942-filadelfiya-s-zelenym</url>
+<price>639</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44e254215b_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Филадельфия с зеленым луком</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8945" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/8945-heppi-ebi</url>
+<price>535</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a002092045a7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Хэппи эби</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>270 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="8948" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sushi/product/8948-onigiri-s-tuncom</url>
+<price>309</price>
+<currencyId>RUR</currencyId>
+<categoryId>283</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68d97db774f08_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Онигири с тунцом</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>120 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>суши и онигири</custom_label_0>
+</offer>
+<offer id="8949" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sushi/product/8949-onigiri-s-krevetkoi</url>
+<price>309</price>
+<currencyId>RUR</currencyId>
+<categoryId>283</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68d97db9ac4d9_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Онигири с креветкой</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>130 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>суши и онигири</custom_label_0>
+</offer>
+<offer id="8950" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sushi/product/8950-onigiri-s-lososem</url>
+<price>419</price>
+<currencyId>RUR</currencyId>
+<categoryId>283</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68d97dbf78f09_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Онигири с лососем</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>115 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>суши и онигири</custom_label_0>
+</offer>
+<offer id="8953" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/8953-trio</url>
+<price>1399</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43dd7e728a_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Трио</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>775 г / 24 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="8976" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/8976-ebi-lya-mur</url>
+<price>1759</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43f3336c65_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Эби Ля-Мур</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1000 г / 32 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="8986" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/8986-soberi-sam-xl</url>
+<price>2519</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68cbb2b830f1c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Собери сам XL</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>6 роллов </weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="8996" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/8996-soberi-sam</url>
+<price>1805</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68cb072b305c6_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Собери сам</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>4 ролла</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9000" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/9000-imbir-</url>
+<price>35</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dba831f29_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Имбирь </name>
+<description/>
+<weight>20гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="9008" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9008-lava-lait-so-snejnym</url>
+<price>389</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44bb7097ff_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава лайт со снежным крабом</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>240 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9034" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/9034-vasabi-</url>
+<price>35</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dba5df68a_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Васаби </name>
+<description/>
+<weight>10 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="9046" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/9046-palochki-bambukovye</url>
+<price>5</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dbd5acb50_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Палочки бамбуковые</name>
+<description/>
+<weight>5 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="9109" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9109-unagi-hot</url>
+<price>435</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a001f15275c2_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Унаги хот</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>245</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9117" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9117-harli</url>
+<price>465</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a0020bc5eaba_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Харли</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>225 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9142" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/deserty/product/9142-bombito</url>
+<price>409</price>
+<currencyId>RUR</currencyId>
+<categoryId>286</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2065252312a_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Бомбито</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>270 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>десерты</custom_label_0>
+</offer>
+<offer id="9145" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9145-blum</url>
+<price>465</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcd0272cfb_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Блум</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>225гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9158" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/stocks/product/9158-roll-losos-2sht-</url>
+<price>489</price>
+<oldprice>718</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>289</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a45f48d1e55_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл лосось (2шт.)</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>280 г / 12 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>акции</custom_label_0>
+</offer>
+<offer id="9225" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9225-razryv-serdechka-</url>
+<price>2055</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/699205b017375_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Разрыв сердечка </name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1325 г / 40 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9255" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9255-trufelnyi-tunec</url>
+<price>545</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44f480fb7c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Трюфельный тунец</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>255гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9256" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9256-trufelnyi-losos</url>
+<price>579</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44f32a7cf1_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Трюфельный лосось</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>230гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9265" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9265-rok-n-rolly</url>
+<price>1499</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/692d0249b6b15_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Рок-н-роллы</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>975 г / 32 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9269" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9269-cezar-lait</url>
+<price>395</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a4506c5c7ad_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Цезарь лайт</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>230гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9270" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9270-roll-sakura-2-0</url>
+<price>329</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a45226540c2_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Сакура 2.0</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>215гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9271" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9271-katana</url>
+<price>359</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69aeb755440bc_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Катана</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>170гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9272" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9272-taifun-2-0</url>
+<price>1499</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43d414cda7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Тайфун 2.0</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>860 г / 30 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9273" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9273-roll-tri-syra-2-0</url>
+<price>349</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e5601c31c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Три сыра 2.0</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>240гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9274" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9274-otval-bashki</url>
+<price>1739</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69fb009f2578c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Отвал башки</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1050 г / 34 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9276" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9276-hit-hot</url>
+<price>1265</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43e8430b30_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Хит хот</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>790 г / 24 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9277" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9277-hit-lait</url>
+<price>1479</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a002048de34b_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Хит лайт</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>715 г / 24 шт </weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9280" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/9280-sous-vasabi-</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dce4d1ee1_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Соус Васаби </name>
+<description/>
+<weight>40гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="9295" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/9295-sous-cezar</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6dd7a58072_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Соус Цезарь</name>
+<description/>
+<weight>40гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="9310" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9310-selloman</url>
+<price>3615</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/677f841acceaa_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Селломан</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>2050 г / 72 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9313" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9313-korporativnyi</url>
+<price>3299</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69c9e34d644d7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Корпоративный</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1835 гр / 64 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9315" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9315-bolshoi-prazdnik</url>
+<price>5155</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43acd328b6_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Большой праздник</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>3185 г / 110 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9334" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9334-chiken-kranch</url>
+<price>399</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44ef77d7f8_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Чикен-Кранч</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>255гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9335" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9335-zapechennyi-s-kuricei</url>
+<price>369</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a00206f89570_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Запеченный с курицей</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>275гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9338" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9338-antikrizisnyi-1</url>
+<price>919</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a434d47f451_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Антикризисный №1</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>770 г / 24 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9339" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9339-antikrizisnyi-2</url>
+<price>1159</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a4356647533_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Антикризисный №2</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>965 г / 32 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9348" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9348-antikrizisnyi-3-</url>
+<price>1479</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43a9189f83_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Антикризисный №3 </name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1240 г / 40 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9352" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9352-sendvich-s-kuricei-sous</url>
+<price>519</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a5e4f803438_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сэндвич с курицей + соус на выбор</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>300/40гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9353" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zakuski/product/9353-stripsy-m-sous-na-vybor-</url>
+<price>399</price>
+<currencyId>RUR</currencyId>
+<categoryId>284</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a001fdb32a5d_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Стрипсы М + соус на выбор </name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>150/40гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>закуски</custom_label_0>
+</offer>
+<offer id="9354" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zakuski/product/9354-stripsy-xl-sous-na-vybor-</url>
+<price>495</price>
+<currencyId>RUR</currencyId>
+<categoryId>284</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a4619692afa_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Стрипсы XL + соус на выбор </name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>210/40гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>закуски</custom_label_0>
+</offer>
+<offer id="9360" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9360-ryba-ili-kurica</url>
+<price>2244</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfccc4557c7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Рыба или курица</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1115 г / 40 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9379" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9379-dai-pyat</url>
+<price>2379</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a43b64d740d_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Дай пять</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1205 г / 40 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9380" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9380-chiken-samurai</url>
+<price>1419</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcda25eace_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Чикен самурай</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1020 г / 32 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9403" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/stocks/product/9403-lava-top</url>
+<price>299</price>
+<oldprice>569</oldprice>
+<currencyId>RUR</currencyId>
+<categoryId>289</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a44cf955939_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава топ</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>250гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>акции</custom_label_0>
+</offer>
+<offer id="9415" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9415-vremya-sendvichei</url>
+<price>1389</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/685baff80987b_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Время сэндвичей</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>700 гр / 16 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9416" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zakuski/product/9416-kartofel-fri</url>
+<price>199</price>
+<currencyId>RUR</currencyId>
+<categoryId>284</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a20653d22ce7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Картофель фри</name>
+<description/>
+<weight>150 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>закуски</custom_label_0>
+</offer>
+<offer id="9429" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9429-filadelfiya-top</url>
+<price>699</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6b75948512_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Филадельфия топ</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>270гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9430" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9430-unagi-royal</url>
+<price>719</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68a6b755c5679_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Унаги Роял</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>270гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9454" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9454-goryachii-set</url>
+<price>1499</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/68cab7e606c7a_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Горячий сет</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1095 гр / 32 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9455" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9455-topovyi</url>
+<price>2059</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a001f95c7e52_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Топовый</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>1120 гр / 40 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9481" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9481-zapechennyi-s-lososem</url>
+<price>599</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/691e00fdf282e_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Запеченный с лососем</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>260гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9482" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/rolly/product/9482-ugor-parmezan</url>
+<price>505</price>
+<currencyId>RUR</currencyId>
+<categoryId>281</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/691e013657cff_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Угорь Пармезан</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>230гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>роллы</custom_label_0>
+</offer>
+<offer id="9483" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9483-syrnaya-tortilya</url>
+<price>459</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6992065459985_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сырная тортилья</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>230гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9484" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9484-zapechennaya-kaliforniya</url>
+<price>559</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/691e018d8d0ed_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Запеченная калифорния</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>295гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9485" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9485-cezar-sendvich</url>
+<price>515</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/691e01b653fca_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Цезарь сэндвич</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>455гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9486" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9486-sendvich-s-ugrem</url>
+<price>459</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/692fbf8e92721_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сэндвич с угрем</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>220гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+<offer id="9487" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9487-tot-samyi</url>
+<price>1869</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a0021a870827_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Тот самый</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>980гр / 28 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9488" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/nabori/product/9488-syrnaya-polovinka</url>
+<price>1739</price>
+<currencyId>RUR</currencyId>
+<categoryId>280</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69dfcdc30a0b7_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сырная половинка</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>975 гр / 32шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>наборы</custom_label_0>
+</offer>
+<offer id="9498" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/drink/product/9498-sok-multifrukt-</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>294</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6932b7b7b60ae_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сок Мультифрукт </name>
+<description/>
+<weight>0,2л</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>напитки</custom_label_0>
+</offer>
+<offer id="9499" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/drink/product/9499-sok-yabloko-vishnya-</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>294</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6932b7c4d5fcf_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Сок Яблоко-Вишня </name>
+<description/>
+<weight>0,2л</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>напитки</custom_label_0>
+</offer>
+<offer id="9506" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sellbox/product/9506-detskii-sellboks-s</url>
+<price>171</price>
+<currencyId>RUR</currencyId>
+<categoryId>297</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a34e627a3bcb_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Детский СеллБокс с игрушкой</name>
+<description>Внутри — коллекционный брелок Селлвестр из сезонной серии, мини-ролл на выбор, закуска. Выбирайте любимые вкусы, а мы соберём всё в фирменную коробочку.</description>
+<weight>1 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>дети любят</custom_label_0>
+</offer>
+<offer id="9514" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zakuski/product/9514-kartofel-fri-xxl</url>
+<price>319</price>
+<currencyId>RUR</currencyId>
+<categoryId>284</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a206555a8225_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Картофель фри XXL</name>
+<description/>
+<weight>240 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>закуски</custom_label_0>
+</offer>
+<offer id="9516" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sauces/product/9516-unagi-sous</url>
+<price>69</price>
+<currencyId>RUR</currencyId>
+<categoryId>288</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/69f43447dca50_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Унаги-соус</name>
+<description/>
+<weight>40 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>соусы и специи</custom_label_0>
+</offer>
+<offer id="9517" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/tom-yam/product/9517-tom-yam-s-krevetkami</url>
+<price>649</price>
+<currencyId>RUR</currencyId>
+<categoryId>305</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a001f6d9cd45_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Том Ям с креветками</name>
+<description>Бульон том ям, кокосовое молоко, тигровые креветки, грибы Цао Гу, помидоры черри, рис, лайм</description>
+<weight>415/100/5 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>том ям</custom_label_0>
+</offer>
+<offer id="9520" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/sellbox/product/9520-brelok-sellvestr-na-vybor</url>
+<price>0</price>
+<currencyId>RUR</currencyId>
+<categoryId>297</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a16c4052dd82_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Брелок Селлвестр (на выбор)</name>
+<description/>
+<weight>1 шт</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>дети любят</custom_label_0>
+</offer>
+<offer id="9532" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/tom-yam/product/9532-tom-yam-s-kuricei</url>
+<price>589</price>
+<currencyId>RUR</currencyId>
+<categoryId>305</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a0021e417a3f_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Том Ям с курицей</name>
+<description>Бульон том ям, кокосовое молоко, филе куриное, грибы Цао Гу, помидоры черри, рис, лайм</description>
+<weight>415/100/5 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>том ям</custom_label_0>
+</offer>
+<offer id="9606" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/novinki/product/9606-lava-s-grebeshkom</url>
+<price>459</price>
+<currencyId>RUR</currencyId>
+<categoryId>278</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2a98360dffa_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Лава с гребешком</name>
+<description/>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>новинки</custom_label_0>
+</offer>
+<offer id="9607" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/novinki/product/9607-tunec-s-grebeshkom</url>
+<price>579</price>
+<currencyId>RUR</currencyId>
+<categoryId>278</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2a97689ff4c_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Тунец с гребешком</name>
+<description/>
+<weight>260 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>новинки</custom_label_0>
+</offer>
+<offer id="9608" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/novinki/product/9608-jarenyi-s-grebeshkom</url>
+<price>409</price>
+<currencyId>RUR</currencyId>
+<categoryId>278</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2a98b3d2b96_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Жареный с гребешком</name>
+<description/>
+<weight>255 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>новинки</custom_label_0>
+</offer>
+<offer id="9609" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/novinki/product/9609-zapechennyi-s-grebeshkom</url>
+<price>579</price>
+<currencyId>RUR</currencyId>
+<categoryId>278</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a2a9929870c3_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Запеченный с гребешком</name>
+<description/>
+<weight>250 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>новинки</custom_label_0>
+</offer>
+<offer id="9623" available="true">
+<url>https://xn--e1afka0abm4b.xn--p1ai/topki/zapechennie/product/9623-roll-ebi-vasabi</url>
+<price>409</price>
+<currencyId>RUR</currencyId>
+<categoryId>282</categoryId>
+<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a3e53e605d92_w900.jpg</picture>
+<pickup>true</pickup>
+<delivery>true</delivery>
+<name>Ролл Эби васаби</name>
+<description>Палочки, соевый соус, васаби и имбирь не входят в комплектацию заказа – добавьте из раздела "Соусы и специи"</description>
+<weight>240 гр</weight>
+<vendor>Сушиселл</vendor>
+<country_of_origin>Россия</country_of_origin>
+<custom_label_0>запеченные</custom_label_0>
+</offer>
+</offers>
+</shop>
+</yml_catalog>
